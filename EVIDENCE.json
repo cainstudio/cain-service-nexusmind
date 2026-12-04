@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.product.evidence.v1",
+ "repository": "cain-service-nexusmind",
+ "component": "nexusmind",
+ "description": "NexusMind: multi-agent decision intelligence",
+ "recorded_at": "2026-12-04T12:19:27.645174Z",
+ "command": "python3 -m pytest -q cain-microservices/nexusmind",
+ "exit_code": 0,
+ "python": "3.14.4",
+ "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+ "summary": "============================== 4 passed in 1.32s ===============================",
+ "evidence_sha256": "c7caca84cc487dca606cbb66f70170bda09c17b719396d353ca62d968d67d764",
+ "source_withheld": true,
+ "limits": [
+  "Test transcript, not a production assessment.",
+  "Engine source withheld under the IP rule.",
+  "No external attestation.",
+  "Constructed tests; not customer data."
+ ]
+}
